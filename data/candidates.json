@@ -1,7 +1,29 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-11-24T12:30:56Z",
+  "updated_at": "2026-12-08T13:14:54Z",
   "candidates": [
+    {
+      "id": "cand-techcrunch-fintech-discovery-be3b4728f13271d8",
+      "slug": "the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot-be3b4728",
+      "type": "product",
+      "title": "The plummeting price of bitcoin has put Trump Media in a difficult spot",
+      "company_ids": [],
+      "country": "US",
+      "sectors": [
+        "Financial Infrastructure"
+      ],
+      "event_date": "2026-12-07",
+      "published_at": "2026-12-07T17:00:03Z",
+      "summary": "TMTG borrowed $450 million from Coinbase and Blockchain.com earlier this year, backed by the company's bitcoin stockpile. Now the price of bitcoin has fallen far enough to trigger a margin call — essentially forcing TMTG to pay up.",
+      "discovery_url": "https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot",
+      "publisher": "TechCrunch",
+      "source_id": "techcrunch-fintech-discovery",
+      "source_tier": "secondary",
+      "retrieved_at": "2026-12-08T13:14:54Z",
+      "verification_status": "unverified",
+      "verification_notes": "secondary sources are discovery-only; locate an allowlisted primary source before publication.",
+      "content_hash": "1bcf7809fb1d7425fbdfebd563b0cf0ca4d187623cbf331e1cacbed5f25fef57"
+    },
     {
       "id": "cand-techcrunch-fintech-discovery-cdf881dfccd31ef0",
       "slug": "supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-cdf881df",
