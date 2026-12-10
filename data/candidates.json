@@ -1,7 +1,29 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-08T13:14:54Z",
+  "updated_at": "2026-12-10T16:53:06Z",
   "candidates": [
+    {
+      "id": "cand-techcrunch-fintech-discovery-1ecfb97c8a28e28a",
+      "slug": "karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-ca-1ecfb97c",
+      "type": "funding",
+      "title": "Karta raises $50M Series B to help rich foreigners use American credit cards",
+      "company_ids": [],
+      "country": "US",
+      "sectors": [
+        "Financial Infrastructure"
+      ],
+      "event_date": "2026-12-09",
+      "published_at": "2026-12-09T16:44:28Z",
+      "summary": "The funding round was led by Norwest, with participation from Galaxy Ventures, Illuminate, Canary, F-Prime, and VanEck.",
+      "discovery_url": "https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards",
+      "publisher": "TechCrunch",
+      "source_id": "techcrunch-fintech-discovery",
+      "source_tier": "secondary",
+      "retrieved_at": "2026-12-10T16:53:06Z",
+      "verification_status": "unverified",
+      "verification_notes": "secondary sources are discovery-only; locate an allowlisted primary source before publication.",
+      "content_hash": "0656af4710a8bbe7ed8a43c44cf7e5be6b48be600fce6d5549ff3e13934718ce"
+    },
     {
       "id": "cand-techcrunch-fintech-discovery-be3b4728f13271d8",
       "slug": "the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot-be3b4728",
