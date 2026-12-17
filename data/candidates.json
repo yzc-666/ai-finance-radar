@@ -1,7 +1,29 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-10T16:53:06Z",
+  "updated_at": "2026-12-17T08:28:20Z",
   "candidates": [
+    {
+      "id": "cand-techcrunch-fintech-discovery-dded9b4e2176d816",
+      "slug": "fintech-vc-ribbit-capital-eyes-1-5b-across-3-new-funds-dded9b4e",
+      "type": "product",
+      "title": "Fintech VC Ribbit Capital eyes $1.5B across 3 new funds",
+      "company_ids": [],
+      "country": "US",
+      "sectors": [
+        "Financial Infrastructure"
+      ],
+      "event_date": "2026-12-16",
+      "published_at": "2026-12-16T22:40:04Z",
+      "summary": "Ribbit Capital has three new investment vehicles, each with a $500 million fundraising target.",
+      "discovery_url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds",
+      "publisher": "TechCrunch",
+      "source_id": "techcrunch-fintech-discovery",
+      "source_tier": "secondary",
+      "retrieved_at": "2026-12-17T08:28:20Z",
+      "verification_status": "unverified",
+      "verification_notes": "secondary sources are discovery-only; locate an allowlisted primary source before publication.",
+      "content_hash": "d16e4991432ab7191c3270ac5c218f1f563641c31c4dd4f700a21d0f25acf24d"
+    },
     {
       "id": "cand-techcrunch-fintech-discovery-1ecfb97c8a28e28a",
       "slug": "karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-ca-1ecfb97c",
