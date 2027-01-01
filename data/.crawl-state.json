@@ -2,7 +2,7 @@
   "version": 1,
   "sources": {
     "alphasense-newsroom": {
-      "last_attempt_at": "2026-12-31T09:28:19Z",
+      "last_attempt_at": "2027-01-01T09:48:30Z",
       "requests": {
         "4b3d7f563dcacbce": {
           "last_checked_at": "2026-12-16T13:29:11Z"
@@ -12,61 +12,61 @@
       "last_error": "HTTPError: HTTP Error 410: Gone"
     },
     "rogo-newsroom": {
-      "last_attempt_at": "2026-12-31T09:28:19Z",
+      "last_attempt_at": "2027-01-01T09:48:30Z",
       "last_status": "skipped-no-machine-endpoint"
     },
     "hebbia-newsroom": {
-      "last_attempt_at": "2026-12-31T09:28:19Z",
+      "last_attempt_at": "2027-01-01T09:48:30Z",
       "last_status": "skipped-no-machine-endpoint"
     },
     "feedzai-newsroom": {
-      "last_attempt_at": "2026-12-31T09:28:19Z",
+      "last_attempt_at": "2027-01-01T09:48:30Z",
       "last_status": "skipped-no-machine-endpoint"
     },
     "zest-ai-newsroom": {
-      "last_attempt_at": "2026-12-31T09:28:19Z",
+      "last_attempt_at": "2027-01-01T09:48:30Z",
       "last_status": "skipped-no-machine-endpoint"
     },
     "sardine-newsroom": {
-      "last_attempt_at": "2026-12-31T09:28:19Z",
+      "last_attempt_at": "2027-01-01T09:48:30Z",
       "last_status": "skipped-no-machine-endpoint"
     },
     "ant-group-newsroom": {
-      "last_attempt_at": "2026-12-31T09:28:19Z",
+      "last_attempt_at": "2027-01-01T09:48:30Z",
       "last_status": "skipped-no-machine-endpoint"
     },
     "qifu-investor-relations": {
-      "last_attempt_at": "2026-12-31T09:28:19Z",
+      "last_attempt_at": "2027-01-01T09:48:30Z",
       "last_status": "skipped-no-machine-endpoint"
     },
     "linklogis-press-center": {
-      "last_attempt_at": "2026-12-31T09:28:19Z",
+      "last_attempt_at": "2027-01-01T09:48:30Z",
       "last_status": "skipped-no-machine-endpoint"
     },
     "sec-press-releases": {
-      "last_attempt_at": "2026-12-31T09:28:19Z",
+      "last_attempt_at": "2027-01-01T09:48:30Z",
       "requests": {
         "8940dd773777ae62": {
-          "last_checked_at": "2026-12-31T09:28:19Z",
-          "etag": "\"1798707788\"",
-          "last_modified": "Thu, 31 Dec 2026 09:03:08 GMT"
+          "last_checked_at": "2027-01-01T09:48:30Z",
+          "etag": "\"1798790340\"",
+          "last_modified": "Fri, 01 Jan 2027 07:59:00 GMT"
         }
       },
       "last_status": "ok"
     },
     "techcrunch-fintech-discovery": {
-      "last_attempt_at": "2026-12-31T09:28:19Z",
+      "last_attempt_at": "2027-01-01T09:48:30Z",
       "requests": {
         "d1ec7d97e3dc3a8b": {
-          "last_checked_at": "2026-12-31T09:28:19Z",
-          "etag": "W/\"cba67bdcaa8a3c3aef089d8a903ad191\"",
-          "last_modified": "Wed, 30 Dec 2026 19:35:35 GMT"
+          "last_checked_at": "2027-01-01T09:48:30Z",
+          "etag": "W/\"5b1c1f73ec0bb596d3455fe918475e38\"",
+          "last_modified": "Fri, 01 Jan 2027 07:20:52 GMT"
         }
       },
       "last_status": "ok"
     },
     "fintech-futures-discovery": {
-      "last_attempt_at": "2026-12-31T09:28:19Z",
+      "last_attempt_at": "2027-01-01T09:48:30Z",
       "requests": {
         "2bc65ed06cb3ee4f": {}
       },
@@ -74,6 +74,6 @@
       "last_error": "HTTPError: HTTP Error 403: Forbidden"
     }
   },
-  "last_run_at": "2026-12-31T09:28:19Z",
+  "last_run_at": "2027-01-01T09:48:30Z",
   "overlap_hours": 72
 }
